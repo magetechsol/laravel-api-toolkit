@@ -1,4 +1,4 @@
-﻿{
+{
     "name":  "magetech/laravel-api-toolkit",
     "description":  "Standardized enterprise API responses, errors and API architecture for Laravel.",
     "keywords":  [
